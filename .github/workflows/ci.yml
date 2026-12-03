@@ -39,7 +39,7 @@ jobs:
   organization:
     permissions:
       contents: read
-    uses: computer-mcp/github-workflows/.github/workflows/organization.yml@fd25fcface41732fda099017c6945912366fc7c1
+    uses: computer-mcp/github-workflows/.github/workflows/organization.yml@d1235cc8d2d86df99770c30b5a0b64469085e931
     with:
       # The catalog under review must match the live inventory and About sentences.
       declaration-revision: ${{ github.event.pull_request.head.sha || github.sha }}
