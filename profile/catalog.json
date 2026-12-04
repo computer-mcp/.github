@@ -104,6 +104,17 @@
           "kind": "library",
           "title": "Cursor",
           "about": "Computer MCP family plugin for Cursor Agent CLI and ACP integration."
+        },
+        {
+          "name": "plugin-trae",
+          "outcome": "Run a TRAE coding session from your chat over ACP.",
+          "icon": {
+            "light": "https://raw.githubusercontent.com/computer-mcp/plugin-trae/HEAD/.github/assets/logo/logo-light.png",
+            "dark": "https://raw.githubusercontent.com/computer-mcp/plugin-trae/HEAD/.github/assets/logo/logo-dark.png"
+          },
+          "kind": "library",
+          "title": "TRAE",
+          "about": "Computer MCP family plugin for TRAE sessions through ACP."
         }
       ]
     },
