@@ -1,5 +1,5 @@
 ---
-description: Route changes to computer-mcp organization data, conventions, design assets and shared instruction units.
+description: Route changes to Computer MCP organization data, conventions and design assets.
 ---
 # Organization Agent Guide
 
@@ -10,8 +10,7 @@ Read `README.md` first for repository purpose and entry points.
 - For the public organization entry point, edit `profile/catalog.json` and
   regenerate `profile/README.md`; `README.md` gives the commands.
 - For conventions shared by every repository, read `MAINTENANCE.md`.
-- Before changing shared version, plugin compatibility or dependency rules,
-  read `VERSIONING.md`.
+- Before changing shared version or dependency rules, read `VERSIONING.md`.
 - For repository settings, GitHub Apps and Actions credentials, change
   `MAINTENANCE.md` with the setting; the organization check in
   [computer-mcp/github-workflows](https://github.com/computer-mcp/github-workflows)
@@ -24,9 +23,6 @@ Read `README.md` first for repository purpose and entry points.
 - For positioning, the tagline and other text rendered into images, read the
   main repository's
   [ProductIdentity](https://github.com/computer-mcp/computer-mcp/blob/master/Documentation/Architecture/ProductIdentity.md).
-- `.agent/instructions/shared/` holds the instruction units member plugins
-  install; state only rules that hold for every member plugin, and regenerate
-  the plugins after changing them.
 
 ## Repository Guardrails
 

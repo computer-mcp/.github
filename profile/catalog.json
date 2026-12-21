@@ -13,7 +13,7 @@
   "navigation": {
     "documentation": {
       "label": "Documentation",
-      "url": "https://github.com/computer-mcp/computer-mcp/tree/master/Documentation"
+      "url": "https://computer-mcp.github.io/"
     },
     "contributing": {
       "label": "Contributing",
@@ -36,7 +36,7 @@
       "repositories": [
         {
           "name": "computer-mcp",
-          "outcome": "Connect ChatGPT and other MCP clients to your Mac's tools, with permissions set on each computer.",
+          "outcome": "Get Computer MCP releases, read the docs and report issues.",
           "icon": {
             "light": "https://raw.githubusercontent.com/computer-mcp/computer-mcp/HEAD/.github/assets/logo/logo-light.png",
             "dark": "https://raw.githubusercontent.com/computer-mcp/computer-mcp/HEAD/.github/assets/logo/logo-dark.png"
@@ -47,128 +47,41 @@
         },
         {
           "name": "homebrew-tap",
-          "outcome": "Install the Computer MCP App and Apple CLI with Homebrew.",
+          "outcome": "Install Computer MCP with Homebrew.",
           "icon": {
             "light": "https://raw.githubusercontent.com/computer-mcp/computer-mcp/HEAD/.github/assets/logo/logo-light.png",
             "dark": "https://raw.githubusercontent.com/computer-mcp/computer-mcp/HEAD/.github/assets/logo/logo-dark.png"
           },
           "kind": "distribution",
           "title": "Homebrew Tap",
-          "about": "Homebrew formulae and casks for Computer MCP and Apple CLI."
+          "about": "Homebrew tap for Computer MCP."
         },
         {
           "name": "computer-mcp.github.io",
-          "outcome": "Read the product guide, get verified downloads and browse the plugin catalog.",
+          "outcome": "Follow the setup guide and find verified downloads.",
           "icon": {
             "light": "https://raw.githubusercontent.com/computer-mcp/computer-mcp/HEAD/.github/assets/logo/logo-light.png",
             "dark": "https://raw.githubusercontent.com/computer-mcp/computer-mcp/HEAD/.github/assets/logo/logo-dark.png"
           },
           "kind": "website",
           "title": "Website",
-          "about": "Computer MCP website: product overview, setup guide, verified downloads and plugin catalog."
+          "about": "Computer MCP website with a product overview, setup guide and verified downloads."
         }
       ]
     },
     {
-      "title": "Hand work to coding agents",
-      "repositories": [
-        {
-          "name": "plugin-claude",
-          "outcome": "Run Claude Code from your chat and stream its results back.",
-          "icon": {
-            "light": "https://raw.githubusercontent.com/computer-mcp/plugin-claude/HEAD/.github/assets/logo/logo-light.png",
-            "dark": "https://raw.githubusercontent.com/computer-mcp/plugin-claude/HEAD/.github/assets/logo/logo-dark.png"
-          },
-          "kind": "library",
-          "title": "Claude Code",
-          "about": "Computer MCP family plugin for Claude Code CLI and streaming MCP integration."
-        },
-        {
-          "name": "plugin-codex",
-          "outcome": "Run Codex from your chat and inspect its protocol traffic.",
-          "icon": {
-            "light": "https://raw.githubusercontent.com/computer-mcp/plugin-codex/HEAD/.github/assets/logo/logo-light.png",
-            "dark": "https://raw.githubusercontent.com/computer-mcp/plugin-codex/HEAD/.github/assets/logo/logo-dark.png"
-          },
-          "kind": "library",
-          "title": "Codex",
-          "about": "Computer MCP family plugin for optional Codex execution and protocol inspection."
-        },
-        {
-          "name": "plugin-cursor",
-          "outcome": "Run Cursor's agent from your chat over ACP.",
-          "icon": {
-            "light": "https://raw.githubusercontent.com/computer-mcp/plugin-cursor/HEAD/.github/assets/logo/logo-light.png",
-            "dark": "https://raw.githubusercontent.com/computer-mcp/plugin-cursor/HEAD/.github/assets/logo/logo-dark.png"
-          },
-          "kind": "library",
-          "title": "Cursor",
-          "about": "Computer MCP family plugin for Cursor Agent CLI and ACP integration."
-        },
-        {
-          "name": "plugin-trae",
-          "outcome": "Run a TRAE coding session from your chat over ACP.",
-          "icon": {
-            "light": "https://raw.githubusercontent.com/computer-mcp/plugin-trae/HEAD/.github/assets/logo/logo-light.png",
-            "dark": "https://raw.githubusercontent.com/computer-mcp/plugin-trae/HEAD/.github/assets/logo/logo-dark.png"
-          },
-          "kind": "library",
-          "title": "TRAE",
-          "about": "Computer MCP family plugin for TRAE sessions through ACP."
-        }
-      ]
-    },
-    {
-      "title": "Add tools for your Mac",
-      "repositories": [
-        {
-          "name": "plugin-computer-use",
-          "outcome": "Let your chat see and act on the apps on your Mac.",
-          "icon": {
-            "light": "https://raw.githubusercontent.com/computer-mcp/plugin-computer-use/HEAD/.github/assets/logo/logo-light.png",
-            "dark": "https://raw.githubusercontent.com/computer-mcp/plugin-computer-use/HEAD/.github/assets/logo/logo-dark.png"
-          },
-          "kind": "library",
-          "title": "Computer Use",
-          "about": "Computer MCP family plugin for native desktop observation and actions."
-        },
-        {
-          "name": "plugin-swift-format",
-          "outcome": "Format and lint Swift code with a verified swift-format.",
-          "icon": {
-            "light": "https://raw.githubusercontent.com/computer-mcp/plugin-swift-format/HEAD/.github/assets/logo/logo-light.png",
-            "dark": "https://raw.githubusercontent.com/computer-mcp/plugin-swift-format/HEAD/.github/assets/logo/logo-dark.png"
-          },
-          "kind": "library",
-          "title": "Swift Format",
-          "about": "Computer MCP family plugin for verified Swift formatting and linting."
-        },
-        {
-          "name": "apple-cli",
-          "outcome": "Use Notes, Reminders, Calendar and other Apple apps from the terminal or an MCP client.",
-          "icon": {
-            "light": "https://raw.githubusercontent.com/computer-mcp/apple-cli/HEAD/.github/assets/logo/logo-light.png",
-            "dark": "https://raw.githubusercontent.com/computer-mcp/apple-cli/HEAD/.github/assets/logo/logo-dark.png"
-          },
-          "kind": "tool",
-          "title": "Apple CLI",
-          "about": "A local macOS CLI and MCP server for Apple apps."
-        }
-      ]
-    },
-    {
-      "title": "Maintain the family",
+      "title": "Maintain Computer MCP",
       "repositories": [
         {
           "name": "github-workflows",
-          "outcome": "Run the same checks and releases in every Computer MCP repository.",
+          "outcome": "Run shared source policy and organization checks.",
           "icon": {
             "light": "https://raw.githubusercontent.com/computer-mcp/github-workflows/HEAD/.github/assets/logo/logo-light.png",
             "dark": "https://raw.githubusercontent.com/computer-mcp/github-workflows/HEAD/.github/assets/logo/logo-dark.png"
           },
           "kind": "library",
           "title": "Shared Workflows",
-          "about": "Reusable workflows and checks for Computer MCP repositories: source policy, the organization check, the shared plugin runtime and plugin releases."
+          "about": "Reusable GitHub Actions workflows and checks for Computer MCP repositories."
         }
       ]
     }

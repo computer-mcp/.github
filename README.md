@@ -14,8 +14,8 @@ documents; reusable workflows and their checks live in
   `CONTRIBUTING.md`, `GOVERNANCE.md`, `SECURITY.md`, `SUPPORT.md`,
   `.github/ISSUE_TEMPLATE/` and the pull request template) apply to every
   repository without its own version.
-- [VERSIONING.md](VERSIONING.md) holds shared version, tag, release-record,
-  plugin compatibility and dependency rules.
+- [VERSIONING.md](VERSIONING.md) holds shared version, tag, release-record
+  and dependency rules.
 - `DESIGN.md` is the design system: tokens, components, the icon family and
   composition rules, with the icon entries in its Iconography section.
 - `.github/design/icons/<name>/` holds each icon's original layers, where it

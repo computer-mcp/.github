@@ -8,10 +8,9 @@ body:
       label: Component
       options:
         - Computer MCP App or CLI
-        - Plugin
-        - Apple CLI
         - Homebrew tap
-        - Website or plugin catalog
+        - Website
+        - Shared GitHub workflows
         - Other
     validations:
       required: true
