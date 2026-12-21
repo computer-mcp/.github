@@ -1,14 +1,13 @@
 # Maintenance
 
 These conventions apply to every Computer MCP repository.
-[VERSIONING.md](VERSIONING.md) owns shared version, tag, release-record, plugin
-compatibility and dependency rules. Each repository owns its version sources,
-release procedure and written exceptions.
+[VERSIONING.md](VERSIONING.md) owns shared version, tag, release-record and
+dependency rules. Each repository owns its version sources, release procedure
+and written exceptions.
 
 ## Branches and changes
 
-- The default branch is `master`. A fork keeps its upstream branch names; the
-  MCP Swift SDK fork's default branch is its maintained release branch.
+- The default branch is `master`.
 - Changes land through pull requests with passing checks and are squash merged.
   Merged branches are deleted automatically.
 - Maintainer commits use the owner's name `showxu` and noreply email
@@ -20,30 +19,27 @@ release procedure and written exceptions.
   `type(scope)!: subject`, with optional scope and `!`. Types are `build`,
   `chore`, `ci`, `docs`, `feat`, `fix`, `perf`, `refactor`, `revert`, `style`
   and `test`.
-- Commits and pull requests carry no tool or agent attribution, such as
-  generated-by lines or co-author trailers for tools; real human co-authors may
-  be credited.
-- Committed content contains no paths from a maintainer's machine, such as
-  `/Users/<name>/`, and no references into local `.agent/` task state.
+- Commits and pull requests carry no tool or agent attribution, including AI
+  attribution trailers and generated-by lines. For shared work, real human
+  co-authors may be credited.
+- Committed content contains no paths from a maintainer's machine and
+  no references into local `.agent/` task state. Resolve all conflict markers
+  before committing.
 - The [source policy](https://github.com/computer-mcp/github-workflows#source-policy)
-  checks pull request titles, added content and added or modified paths, and
-  requires default-branch commits to be verified and committed by GitHub or the
-  owner.
-- Each public repository enforces these rules with a `default branch` ruleset
-  that has no bypass: it blocks deletion and force pushes, requires signed
-  commits, and accepts only squash-merged pull requests whose required checks
-  pass. The host repository, `computer-mcp`, whose pull requests often build on
-  one another, merges through a merge queue instead of requiring branches to be
-  up to date: the queue squash merges each pull request only after its own
-  required checks pass on its queued result, and its CI also runs on
-  `merge_group` events. Automation proposes its changes as pull requests that merge
-  automatically once those checks pass. It acts through the Computer MCP
-  Updater GitHub App, installed only where automation proposes changes: the
-  App's installation token has GitHub create each proposal commit through the
-  API, which GitHub signs, and opens the pull request, whose checks then run on
-  their own. A commit made with `git commit` in a workflow is unsigned, and a
-  pull request opened with the workflow token waits for manual approval before
-  its checks run.
+  checks pull request titles, added content and added or modified paths. It
+  also checks pull request bodies and commit messages for attribution and other
+  prohibited content. Bare AI product names are restricted in pull request
+  titles, commit subjects and source code. Documentation can name products
+  when describing integrations. The organization requires default-branch
+  commits to be verified and committed by GitHub or the owner.
+- Each public repository has an active `default branch` ruleset that blocks
+  deletion and force pushes and accepts only squash-merged pull requests with
+  passing required checks. Its bypass actor is `OrganizationAdmin` with
+  `always` mode. The ruleset omits `required_signatures` and `merge_queue`.
+- The Computer MCP Updater GitHub App proposes updates to the website and
+  Homebrew tap through pull requests. Its installation token has GitHub
+  create and sign proposal commits through the API and open pull requests
+  that run the repositories' checks.
 
 ## Signing
 
@@ -67,20 +63,14 @@ commits with `git verify-commit HEAD`.
 
 ## Licenses
 
-- The App, the plugins and the website use the Functional Source License 1.1
+- The App and the website use the Functional Source License 1.1
   with the Apache 2.0 future license (FSL-1.1-ALv2). Their `LICENSE` files are
   identical, and each release becomes available under Apache-2.0 two years
   after publication.
-- Apple CLI and the Homebrew tap use Apache-2.0. The MCP Swift SDK fork keeps
-  its upstream license. This repository has no license of its own.
+- The Homebrew tap uses Apache-2.0. This repository has no license of its own.
 - A license change applies from the next release; published releases keep the
   license they shipped with. Bundled third-party material keeps its own
   license, listed in the repository's `THIRD_PARTY_NOTICES.md`.
-
-## Plugins
-
-After a plugin release, its `notify-catalog.yml` workflow asks the website to
-refresh the plugin catalog through the Computer MCP Release Notifier GitHub App.
 
 ## GitHub settings
 
@@ -95,16 +85,16 @@ an Actions credential, and update this section in the same change.
   workflows, like the organization default, get a read-only token that cannot
   approve pull requests.
 - Each public repository's `default branch` ruleset requires at least one
-  check; each repository's CI owns which. The `computer-mcp` default branch
-  ruleset is the only ruleset with a merge queue, and its required checks do
-  not also require an up-to-date branch.
+  check. Each repository's CI owns which checks are required.
+- The `computer-mcp` repository has an active `Immutable release tags`
+  ruleset for `refs/tags/v*` that blocks updates, deletions and force pushes.
+  It has no bypass actors.
 - Only these GitHub Apps are installed. Each has exactly the listed
   permissions, is installed only on the listed repositories and subscribes to
-  no events:
+  no events.
 
 | App | Permissions | Installed on | Credentials | Stored in |
 | --- | --- | --- | --- | --- |
-| `computer-mcp-release-notifier` | `actions: write` | `computer-mcp.github.io` | `CATALOG_APP` | `plugin-claude`, `plugin-codex`, `plugin-computer-use`, `plugin-cursor`, `plugin-swift-format` |
 | `computer-mcp-updater` | `contents: write`, `pull_requests: write` | `computer-mcp.github.io`, `homebrew-tap` | `AUTOMATION_APP` | `computer-mcp.github.io`, `homebrew-tap` |
 
 - A repository that uses an App keeps the App's client ID in the
@@ -128,9 +118,8 @@ an Actions credential, and update this section in the same change.
   `logo-light.png` and `logo-dark.png`, `social-preview/social-preview.png`,
   and `terminal/` or `screenshots/` where the product has them.
 - `AGENTS.md` is generated by `agents` from the repository's instruction
-  units in `.agent/instructions/`; member plugins also install this
-  repository's `shared/` units. Commit the units, `.agent/agents.yaml`,
-  `.agent/agents.resolved` and the generated files together; the rest of
+  units in `.agent/instructions/`. Commit the units, `.agent/agents.yaml`,
+  `.agent/agents.resolved` and the generated files together. The rest of
   `.agent/` stays local and untracked.
 
 ## Community files
@@ -148,4 +137,3 @@ no version of its own:
   entirely, so repository-specific fields belong in the shared templates.
 - `LICENSE`, `.github/CODEOWNERS`, `.github/dependabot.yml` and workflows are
   not inherited; each repository carries its own.
-- The MCP Swift SDK fork keeps its upstream files.
