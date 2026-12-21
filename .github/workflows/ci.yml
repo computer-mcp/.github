@@ -7,39 +7,10 @@ on:
 permissions:
   contents: read
 jobs:
-  presentation:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - name: Lint DESIGN.md
-        uses: showxu/skills/skills/github-readme-design/scripts@36707036061a2d0ba012184ef0b6d6820082127f
-        with:
-          asset: design
-          command: lint
-          design: DESIGN.md
-      - name: Check the organization profile
-        uses: showxu/skills/skills/github-readme-design/scripts@36707036061a2d0ba012184ef0b6d6820082127f
-        with:
-          asset: profile
-          design: DESIGN.md
-          catalog: profile/catalog.json
-      - name: Check this repository's social preview
-        uses: showxu/skills/skills/github-readme-design/scripts@36707036061a2d0ba012184ef0b6d6820082127f
-        with:
-          asset: social-preview
-          design: DESIGN.md
-          fonts: .github/design/fonts
-          catalog: profile/catalog.json
-          repository: .github
-          icon: profile/assets/mark-light.png
-          assets: .github/assets/social-preview
   organization:
     permissions:
       contents: read
-    uses: computer-mcp/github-workflows/.github/workflows/organization.yml@d1235cc8d2d86df99770c30b5a0b64469085e931
+    uses: computer-mcp/github-workflows/.github/workflows/organization.yml@f0b3ebc8192a8e166ea455f3e5b81a48323ca185
     with:
       # The catalog under review must match the live inventory and About sentences.
       declaration-revision: ${{ github.event.pull_request.head.sha || github.sha }}
