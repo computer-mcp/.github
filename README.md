@@ -57,8 +57,7 @@ icon.
 
 ## Profile and social previews
 
-The `github-readme-design` toolchain in the skills repository
-(`skills/github-readme-design/scripts`) renders the profile and every social
+The organization presentation toolchain renders the profile and every social
 preview from DESIGN, the catalog and the bundled fonts. Install it into an
 ignored directory with `npm ci --ignore-scripts`, then:
 

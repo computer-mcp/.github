@@ -31,7 +31,7 @@ Read `README.md` first for repository purpose and entry points.
 - Change `DESIGN.md` or `profile/catalog.json`, regenerate, and commit inputs
   and outputs together. Never edit generated files by hand.
 - Before committing, lint DESIGN and check the profile with the
-  `github-readme-design` toolchain.
+  organization presentation toolchain.
 - Deliver icons and social previews to other repositories through a pull
   request in each repository, and record each consumed copy in the icon's
   `provenance.json`.

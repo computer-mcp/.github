@@ -446,15 +446,15 @@ spacing follows a 4px unit. Reference pages use a single 720px reading column.
   the link leaving the request, bending once and entering the top of the computer. Packets sit on
   the vertical run of the link.
 - **README first screen:** centered, in order: the repository's logo from `.github/assets/logo/`
-  in light and dark, its name, its accepted sentence, its badges and a navigation row, as
-  `github-readme-design` lays it out.
+  in light and dark, its name, its accepted sentence, its badges and a navigation row, using the
+  organization presentation toolchain.
 - **Terminal demo:** a CLI's Quick look is a recorded session on a card in the surface color, with a
   neutral title bar carrying the session's title, a hairline frame and 12px corners; prompts in
   violet, commands in ink and output in muted ink, set in JetBrains Mono, rendered in light and dark
-  by the `github-readme-design` toolchain from the terminal components.
+  by the organization presentation toolchain from the terminal components.
 - **Social preview (1280 × 640):** the icon on the left at the social-preview size, then the
   owner, the title and the repository's complete About sentence, rendered by the
-  `github-readme-design` toolchain from the social-preview components and `profile/catalog.json`.
+  organization presentation toolchain from the social-preview components and `profile/catalog.json`.
 - **Organization profile:** generated from `profile/catalog.json` with the profile components:
   the umbrella mark, the promise and a secondary line, navigation, and the repositories by the
   reader's job.
@@ -679,7 +679,7 @@ keyboard operation and reduced-motion support.
 ## Iteration Guide
 
 Change tokens here first. Regenerate icons with their generators and the organization profile and
-each repository's social preview with the `github-readme-design` toolchain, then deliver the
+each repository's social preview with the organization presentation toolchain, then deliver the
 consumed copies through each repository's own pull request and record them in the icon's
 `provenance.json`. A new component gets its own Iconography entry: a slab in the colors of the
 product it serves, with a glyph that follows that product's mark. Check the App icon in every macOS
